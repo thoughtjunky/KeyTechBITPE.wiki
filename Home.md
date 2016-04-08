@@ -1,6 +1,6 @@
 Welcome to the KeyTechBITPE wiki!
 
-![](https://onedrive.live.com/redir?resid=AD431BB633F3C0CC!13613&authkey=!ACj_iP_WM-fMbVY&v=3&ithint=photo%2cpng)
+![](https://github.com/thoughtjunky/KeyTechBITPE/blob/master/WinPE%20Scripts%20V1.01/G6_script_2.png?raw=true)
 
 
 # Detailed Description
