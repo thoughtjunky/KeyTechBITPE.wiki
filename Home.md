@@ -1,7 +1,7 @@
 Welcome to the KeyTechBITPE wiki!
 
 ![](https://github.com/thoughtjunky/KeyTechBITPE/blob/master/WinPE%20Scripts%20V1.01/G6_script_2.png?raw=true)
-Note: G6, G6_DD, G6_Selftest, and G6_SelftestDD are Custom BurnInTest scripts that all do more or less the same thing, just adapted to our two configurations in two scenarios.
+Note: G6, G6_DD, G6_Selftest, and G6_SelftestDD are Custom BurnInTest configurations that all do more or less the same thing, just adapted to our two hardware configurations in two scenarios.
 
 # Detailed Description
 This project is the reason I created a GitHub account. I'm just looking for a place to organize my work. I don't have much scripting or programming experience to speak of, and notepad/wordpad isn't cutting it. I'm also trying to integrate Notepad++ into my use of GitHub. I intend to work on it alone, as it is designed for specific hardware and doesn't need to be applicable to anything else. I will not be uploading all aspecs of the project, just the my scripts and batches that work with startnet.cmd 
