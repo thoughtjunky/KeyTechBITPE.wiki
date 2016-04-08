@@ -1,6 +1,6 @@
 Welcome to the KeyTechBITPE wiki!
 
-![](https://github.com/thoughtjunky/KeyTechBITPE/blob/master/WinPE%20Scripts%20V1.01/G6_script_2.png?raw=true)
+![](KeyTechBITPE/mount/G6_script_2.png)
 Note: G6, G6_DD, G6_Selftest, and G6_SelftestDD are Custom BurnInTest configurations that all do more or less the same thing, just adapted to our two hardware configurations in two scenarios.
 
 # Detailed Description
