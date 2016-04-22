@@ -1,5 +1,6 @@
 Welcome to the KeyTechBITPE wiki!
 
+![](https://github.com/thoughtjunky/KeyTechBITPE/blob/master/mount/Windows/System32/winpe.jpg?raw=true)
 ![](https://github.com/thoughtjunky/KeyTechBITPE/blob/master/mount/G6%20Flowchart.png?raw=true)
 Note: G6, G6_DD, G6_Selftest, and G6_SelftestDD are Custom BurnInTest configurations that all do more or less the same thing, just adapted to our two hardware configurations in two scenarios.
 
