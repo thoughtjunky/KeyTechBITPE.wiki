@@ -5,7 +5,7 @@ Welcome to the KeyTechBITPE wiki!
 Note: G6, G6_DD, G6_Selftest, and G6_SelftestDD are Custom BurnInTest configurations that all do more or less the same thing, just adapted to our two hardware configurations in two scenarios.
 
 # Detailed Description
-This project is the reason I created a GitHub account. I'm just looking for a place to organize my work. I don't have much scripting or programming experience to speak of, and notepad/wordpad isn't cutting it. I'm also trying to integrate Notepad++ into my use of GitHub. I intend to work on it alone, as it is designed for specific hardware and doesn't need to be applicable to anything else. I will not be uploading all aspecs of the project, just the my scripts and batches that work with startnet.cmd 
+This project is the reason I created a GitHub account. I'm just looking for a place to organize my work. I don't have much scripting or programming experience to speak of, and notepad/wordpad isn't cutting it. I'm also trying to integrate Notepad++ into my use of GitHub. I intend to work on it alone, as it is designed for specific hardware and doesn't need to be applicable to anything else. I will not be uploading all aspects of the project, just my scripts and batches that work with startnet.cmd 
 
 # Known Issues
 1. WinPE 4.0 is not supported by iFlash 10 or 11 which means I may not be able to update Gen4 BIOS from WinPE, but I'll see if I can find a way to overcome the error with ipmi enumeration.
